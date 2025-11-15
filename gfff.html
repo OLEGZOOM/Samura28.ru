@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отечественное ПО - Надежные программные решения</title>
+    <meta name="description" content="Официальный дистрибьютор ведущего российского ПО">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        :root {
+            --primary: #1a5276;
+            --secondary: #2e86c1;
+            --accent: #e74c3c;
+        }
+
+        header {
+            background: var(--primary);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 2rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 8rem 5% 4rem;
+            text-align: center;
+        }
+
+        .products {
+            padding: 4rem 5%;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            max-width: 100px;
+            height: auto;
+            margin-bottom: 1rem;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact {
+            background: #f5f5f5;
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 5%;
+        }
+
+        .cta-button {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            margin-top: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Отечественное ПО</div>
+            <div class="nav-links">
+                <a href="#products">Продукты</a>
+                <a href="#about">О компании</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Надежные отечественные программные решения</h1>
+        <p>Официальный дистрибьютор ведущего российского ПО</p>
+        <button class="cta-button">Получить консультацию</button>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Наши продукты</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://learn.mgsu.ru/pluginfile.php/193853/course/overviewfiles/bitrix24_2x-1660135947_1x.png" alt="Битрикс24">
+                <h3>Битрикс24</h3>
+                <p>Корпоративный портал и система управления бизнесом</p>
+            </div>
+            <div class="product-card">
+                <img src="https://geosensor.ru/int/img/AstraLinux.png" alt="Astra Linux">
+                <h3>Astra Linux</h3>
+                <p>Безопасная операционная система для государственных учреждений</p>
+            </div>
+            <div class="product-card">
+                <img src="https://nevateka.ru/upload/iblock/958/2rccrnd3y3a2xn6jh3p8n7h22mj37dp9/9428757f02f66186806fb14ec5fedfc8ae443cbdadc199511fbcdf2c744cd3ee.png" alt="Альт">
+                <h3>Альт</h3>
+                <p>Семейство операционных систем на основе Linux</p>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn-ru.bitrix24.ru/b18436662/landing/ac1/ac1cea6fef33291b04c0bf846047e9f3/Dizayn_bez_nazvaniya_8_1x.png" alt="Р7-Офис">
+                <h3>Р7-Офис</h3>
+                <p>Полнофункциональный офисный пакет для совместной работы</p>
+            </div>
+            <div class="product-card">
+                <img src="https://rtmtech.ru/wp-content/uploads/2023/04/MyOffice_horizontal_RU_1.png" alt="МойОфис">
+                <h3>МойОфис</h3>
+                <p>Офисные приложения для корпоративных пользователей</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="padding: 4rem 5%;">
+        <h2>О компании</h2>
+        <p style="margin-top: 1rem; line-height: 1.6;">
+            Мы специализируемся на распространении и внедрении отечественного программного обеспечения. 
+            Наша миссия - способствовать технологическому суверенитету России через предоставление 
+            надежных и безопасных программных решений.
+        </p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Контакты</h2>
+        <div style="margin-top: 2rem;">
+            <p>Телефон: +7 (495) 123-45-67</p>
+            <p>Email: info@otechestvennoe-po.ru</p>
+            <p>Адрес: Москва, ул. Примерная, 123</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Отечественное ПО. Все права защищены.</p>
+    </footer>
+
+    <script>
+        // Плавная прокрутка для якорных ссылок
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Обработчик для кнопки консультации
+        const ctaButton = document.querySelector('.cta-button');
+        if (ctaButton) {
+            ctaButton.addEventListener('click', function() {
+                const contactSection = document.querySelector('#contact');
+                if (contactSection) {
+                    contactSection.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        }
+    </script>
+</body>
+</html>
